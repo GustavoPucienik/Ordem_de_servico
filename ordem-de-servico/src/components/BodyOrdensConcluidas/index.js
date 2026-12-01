@@ -114,7 +114,6 @@ const BodyOrdensConcluidas = () => {
     <div className={styles.bodyOrdensReq}>
       <div className={styles.ordensReq}>
         <h1>Filtrar ordens Concluidas</h1>
-          <script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.17.0/xlsx.full.min.js" integrity="sha512-jDEmOIskGs/j5S3wBWQAL4pOYy3S5a0y3Vav7BgXHnCVcUBXkf1OqzYS6njmDiKyqes22QEX8GSIZZ5pGk+9nA==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
         <form className={styles.filtroForm} onSubmit={handleSubmit} >
 
           {/* Campo de filtro por nome de usuário */}
